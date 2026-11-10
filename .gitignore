@@ -1,0 +1,24 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime logs & temp artifacts
+*.log
+*.tmp
+*.bak
+
+# Build & IDE caches
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Keep root KillChrome.exe deliverable tracked (uncomment below to ignore binaries)
+# *.exe
+
